@@ -1,4 +1,4 @@
-Hoy he hecho 2. Este no sigue la regla 30 de Wolfram para autómatas celulares, pero sí es un autómata celular (basado en Gray-Scott).
+Hoy toca hacer algo humano. Sangrar, por ejemplo.
 
 ![](https://raw.githubusercontent.com/svcnt/GENUARY/master/export/G02/2021121010128.png) ![](https://raw.githubusercontent.com/svcnt/GENUARY/master/export/G02/2021121414116.png) ![](https://raw.githubusercontent.com/svcnt/GENUARY/master/export/G02/202112141417.png) ![](https://raw.githubusercontent.com/svcnt/GENUARY/master/export/G02/2021121414130.png)
 
