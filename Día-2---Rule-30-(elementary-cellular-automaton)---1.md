@@ -1,4 +1,4 @@
-![](https://raw.githubusercontent.com/svcnt/GENUARY/master/export/G02/2021121010128.png) ![](https://raw.githubusercontent.com/svcnt/GENUARY/master/export/G02/2021121414116.png) ![](https://raw.githubusercontent.com/svcnt/GENUARY/master/export/G02/202112141417.png)
+![](https://raw.githubusercontent.com/svcnt/GENUARY/master/export/G02/2021121010128.png) ![](https://raw.githubusercontent.com/svcnt/GENUARY/master/export/G02/2021121414116.png) ![](https://raw.githubusercontent.com/svcnt/GENUARY/master/export/G02/202112141417.png) ![](https://raw.githubusercontent.com/svcnt/GENUARY/master/export/G02/2021121414130.png)
 
 ```
 // INFO ************** //
