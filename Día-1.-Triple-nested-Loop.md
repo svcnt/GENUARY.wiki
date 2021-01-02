@@ -1,4 +1,4 @@
-Día 1 / Triple nested loop
+El primer reto es sencillo: usar tres bucles anidados (un bucle dentro de un bucle dentro de un bucle). Se me hacía tarde y opté por la solución más obvia, una red tridimensional. Ahora me siento culpable por haber sido tan perezoso, podría haber pensado algo más chulo y menos evidente. 
 
 ![](https://github.com/svcnt/GENUARY/blob/master/export/G01/244.34033.png)
 ![](https://github.com/svcnt/GENUARY/blob/master/export/G01/353.03955.png)
