@@ -1,4 +1,6 @@
-Segunda aportación al día 2 (esta sí sigue la regla 30).
+Aportación del día 2: autómatas celulares que sigan la [regla 30 de Wolfram](https://en.wikipedia.org/wiki/Rule_30). Nunca había programado estos autómatas y he querido hacerlo de la manera más didáctica posible, de manera que el código sea reutilizable. 
+
+Idea: se puede añadir un array de manera que para definir otras reglas baste con escribir la serie de instrucciones: 1, 1, 1 = 0, etc.
 
 ![](https://raw.githubusercontent.com/svcnt/GENUARY/master/export/G02b/2021121414113.png) ![](https://raw.githubusercontent.com/svcnt/GENUARY/master/export/G02b/2021121414116.png) ![](https://raw.githubusercontent.com/svcnt/GENUARY/master/export/G02b/2021121414123.png)
 
