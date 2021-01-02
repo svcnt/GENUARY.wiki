@@ -2,7 +2,7 @@ Aportación del día 2: autómatas celulares que sigan la [regla 30 de Wolfram](
 
 **Idea**: se puede añadir un array de manera que para definir otras reglas baste con escribir la serie de instrucciones: 1, 1, 1 = 0, etc. Y entonces simplificar en un bucle la serie de condicionales que definen los estados de cada célula.
 
-![](https://raw.githubusercontent.com/svcnt/GENUARY/master/export/G02b/2021121414113.png) ![](https://raw.githubusercontent.com/svcnt/GENUARY/master/export/G02b/2021121414116.png) ![](https://raw.githubusercontent.com/svcnt/GENUARY/master/export/G02b/2021121414123.png)
+![](https://raw.githubusercontent.com/svcnt/GENUARY/master/export/G03/2021121414113.png) ![](https://raw.githubusercontent.com/svcnt/GENUARY/master/export/G03/2021121414116.png) ![](https://raw.githubusercontent.com/svcnt/GENUARY/master/export/G02b/2021121717113.png) ![](https://raw.githubusercontent.com/svcnt/GENUARY/master/export/G02b/2021121717138.png) ![](https://raw.githubusercontent.com/svcnt/GENUARY/master/export/G02b/2021121717143.png)
 
 ```
 // INFO ************** //
