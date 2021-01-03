@@ -1,10 +1,10 @@
-![](https://raw.githubusercontent.com/svcnt/GENUARY/master/export/G04/2021131717111.png)
-![](https://raw.githubusercontent.com/svcnt/GENUARY/master/export/G04/202113171715.png)
-![](https://raw.githubusercontent.com/svcnt/GENUARY/master/export/G04/2021131717154.png)
-![](https://raw.githubusercontent.com/svcnt/GENUARY/master/export/G04/202113171719.png)
-![](https://raw.githubusercontent.com/svcnt/GENUARY/master/export/G04b/2021131818138.png)
-![](https://raw.githubusercontent.com/svcnt/GENUARY/master/export/G04b/202113181815.png)
-![](https://raw.githubusercontent.com/svcnt/GENUARY/master/export/G04b/2021131818158.png)
+<img src="https://raw.githubusercontent.com/svcnt/GENUARY/master/export/G04/2021131717111.png" width="45%">
+<img src="https://raw.githubusercontent.com/svcnt/GENUARY/master/export/G04/202113171715.png" width="45%">
+<img src="https://raw.githubusercontent.com/svcnt/GENUARY/master/export/G04/2021131717154.png" width="45%">
+<img src="https://raw.githubusercontent.com/svcnt/GENUARY/master/export/G04/202113171719.png" width="45%">
+<img src="https://raw.githubusercontent.com/svcnt/GENUARY/master/export/G04b/2021131818138.png" width="45%">
+<img src="https://raw.githubusercontent.com/svcnt/GENUARY/master/export/G04b/202113181815.png" width="45%">
+<img src="https://raw.githubusercontent.com/svcnt/GENUARY/master/export/G04b/2021131818158.png" width="45%">
 
 ```
 // INFO ************** //
