@@ -2,12 +2,16 @@ Aportación del día 2: autómatas celulares que sigan la [regla 30 de Wolfram](
 
 **Idea**: se puede añadir un array de manera que para definir otras reglas baste con escribir la serie de instrucciones: 1, 1, 1 = 0, etc. Y entonces simplificar en un bucle la serie de condicionales que definen los estados de cada célula.
 
-![](https://raw.githubusercontent.com/svcnt/GENUARY/master/export/G02/2021121414113.png) ![](https://raw.githubusercontent.com/svcnt/GENUARY/master/export/G02/2021121414116.png) ![](https://raw.githubusercontent.com/svcnt/GENUARY/master/export/G02b/2021121717113.png) ![](https://raw.githubusercontent.com/svcnt/GENUARY/master/export/G02b/2021121717138.png) ![](https://raw.githubusercontent.com/svcnt/GENUARY/master/export/G02b/2021121717143.png)
-![](https://raw.githubusercontent.com/svcnt/GENUARY/master/export/G02b/2021121919125.png)
-![](https://raw.githubusercontent.com/svcnt/GENUARY/master/export/G02b/2021121919149.png)
-![](https://raw.githubusercontent.com/svcnt/GENUARY/master/export/G02b/2021121919158.png)
-![](https://raw.githubusercontent.com/svcnt/GENUARY/master/export/G02b/2021122020137.png)
-![](https://raw.githubusercontent.com/svcnt/GENUARY/master/export/G02b/202112202018.png)
+<img src = "https://raw.githubusercontent.com/svcnt/GENUARY/master/export/G02/2021121414113.png" width = "45%">
+<img src = "https://raw.githubusercontent.com/svcnt/GENUARY/master/export/G02/2021121414116.png" width = "45%">
+<img src = "https://raw.githubusercontent.com/svcnt/GENUARY/master/export/G02b/2021121717113.png" width = "45%">
+<img src = "https://raw.githubusercontent.com/svcnt/GENUARY/master/export/G02b/2021121717138.png" width = "45%">
+<img src = "https://raw.githubusercontent.com/svcnt/GENUARY/master/export/G02b/2021121717143.png" width = "45%">
+<img src = "https://raw.githubusercontent.com/svcnt/GENUARY/master/export/G02b/2021121919125.png" width = "45%">
+<img src = "https://raw.githubusercontent.com/svcnt/GENUARY/master/export/G02b/2021121919149.png" width = "45%">
+<img src = "https://raw.githubusercontent.com/svcnt/GENUARY/master/export/G02b/2021121919158.png" width = "45%">
+<img src = "https://raw.githubusercontent.com/svcnt/GENUARY/master/export/G02b/2021122020137.png" width = "45%">
+<img src = "https://raw.githubusercontent.com/svcnt/GENUARY/master/export/G02b/202112202018.png" width = "45%">
 
 ```
 // INFO ************** //
