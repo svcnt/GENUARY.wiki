@@ -1,0 +1,157 @@
+El tema del día 6 es: subdivisión triangular.
+
+Ha usado recursión para trazar una serie de triángulos cuyos vértices son los puntos medios del triángulo anterior, y un condicional para colorear las últimas iteraciones.
+
+<img src="https://raw.githubusercontent.com/svcnt/GENUARY/master/export/G06/2021181110.png" width="24%">
+<img src="https://raw.githubusercontent.com/svcnt/GENUARY/master/export/G06/20211811110.png" width="24%">
+<img src="https://raw.githubusercontent.com/svcnt/GENUARY/master/export/G06/2021181114.png" width="24%">
+<img src="https://raw.githubusercontent.com/svcnt/GENUARY/master/export/G06/20211811148.png" width="24%">
+<img src="https://raw.githubusercontent.com/svcnt/GENUARY/master/export/G06/20211811152.png" width="24%">
+<img src="https://raw.githubusercontent.com/svcnt/GENUARY/master/export/G06/20211811154.png" width="24%">
+<img src="https://raw.githubusercontent.com/svcnt/GENUARY/master/export/G06/20211811156.png" width="24%">
+<img src="https://raw.githubusercontent.com/svcnt/GENUARY/master/export/G06/20211811158.png" width="24%">
+
+```
+// LIBRERÍAS ************** //
+//////////////////////////////
+
+// VARIABLES GLOBALES ***** //
+//////////////////////////////
+int ancho = 750;
+int alto = 750;
+String pathData = "../../data/";
+String pathExport = "../../export/";
+
+int iterations[] = {1, 2, 3, 4, 5, 6};
+
+PVector A, B, C, D, E, F, G, H;
+
+// SETUP ****************** //
+//////////////////////////////
+void settings(){
+  size(ancho, alto);
+}
+
+void setup(){
+  frameRate(0.5);
+  colorMode(HSB);
+  stroke(255);
+  noFill();
+
+  for(int i = 0; i < iterations.length; i++){
+    iterations[i] = int(random(3, 7));
+  }
+
+  int var = 0;
+
+  A = new PVector(width/2 + random(-var, var), 10);
+  B = new PVector(width -10, height/2 + random(-var, var));
+  C = new PVector(10, height/2 + random(-var, var));
+  D = new PVector(width/2 + random(-var, var), height - 10);
+
+  E = new PVector(10, 10);
+  F = new PVector(width - 10, 10);
+  G = new PVector(width - 10, height - 10);
+  H = new PVector(10, height - 10);
+
+
+}
+
+// LOOP ******************* //
+//////////////////////////////
+void draw(){
+  background(20);
+  recursiveT(A, B, C, iterations[0]);
+  recursiveT(D, B, C, iterations[1]);
+  recursiveT(A, C, E, iterations[2]);
+  recursiveT(A, B, F, iterations[3]);
+  recursiveT(B, G, D, iterations[4]);
+  recursiveT(D, C, H, iterations[5]);
+
+  setup();
+}
+
+// FUNCIONES ************** //
+//////////////////////////////
+void recursiveT(PVector rtA, PVector rtB, PVector rtC, int iteracion){
+  int n = 0;
+  if(iteracion < 3){
+    noStroke();
+    fill(iteracion * 127);
+  } else {
+    stroke(40);
+    noFill();
+  }
+  triangulo(rtA, rtB, rtC);
+  //pMedio(rtA, rtB);
+  //pMedio(rtB, rtC);
+  //pMedio(rtC, rtA);
+  if(iteracion > 0){
+    iteracion--;
+    recursiveT(
+      pMedio(rtA, rtB),
+      pMedio(rtB, rtC),
+      pMedio(rtC, rtA),
+      iteracion
+    );
+
+    recursiveT(
+      rtC,
+      pMedio(rtB, rtC),
+      pMedio(rtC, rtA),
+      iteracion
+    );
+
+    recursiveT(
+      rtA,
+      pMedio(rtA, rtC),
+      pMedio(rtA, rtB),
+      iteracion
+    );
+  }
+}
+
+PVector pMedio(PVector pmA, PVector pmB){
+  PVector pm = new PVector(0, 0);
+  if(pmA.x < pmB.x){
+    pm.x = pmA.x + (pmB.x - pmA.x)/2;
+  } else {
+    pm.x = pmB.x + (pmA.x - pmB.x)/2;
+  }
+  if(pmA.y < pmB.y){
+    pm.y = pmA.y + (pmB.y - pmA.y)/2;
+  } else {
+    pm.y = pmB.y + (pmA.y - pmB.y)/2;
+  }
+
+  //ellipse(pm.x, pm.y, 5, 5);
+  return(pm);
+}
+
+void triangulo(PVector tA, PVector tB, PVector tC){
+  triangle(tA.x, tA.y, tB.x, tB.y, tC.x, tC.y);
+}
+
+void keyPressed(){
+  if(key == 's'){
+    save(pathExport + "G06/" + timeStamp() + ".png");
+  }
+}
+
+String timeStamp(){
+  String y = str(year());
+  String m = str(month());
+  String d = str(day());
+  String h = str(hour());
+  String mn = str(minute());
+  String s = str(second());
+
+  String ts = y + m + d + h + h + m + s;
+
+  return ts;
+}
+
+void mousePressed(){
+  setup();
+}
+```
